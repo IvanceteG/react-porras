@@ -14,7 +14,6 @@ function App() {
     console.log('useEffect funcional')
     LeerPorras()
   }, [])
-
   return (
     <div>
       <h1>Porras del Atletico vs FC Barcelona</h1>
