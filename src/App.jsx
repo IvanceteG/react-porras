@@ -5,7 +5,7 @@ function App() {
   const [porras, setPorras] = useState([])
 
   async function LeerPorras() {
-    const rutaPorras = await fetch("http://localhost:3000/api/porras");
+    const rutaPorras = await fetch("https://api-porras-h31f.onrender.com/api/porras")   
     const datos = await rutaPorras.json();
     setPorras(datos.porra)
   }
